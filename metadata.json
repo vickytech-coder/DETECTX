@@ -1,0 +1,5 @@
+{
+  "name": "DeepFake Detector AI",
+  "description": "An AI-powered tool that analyzes video frames to detect potential deepfakes using advanced temporal analysis, inspired by LSTM principles. Upload a video to check for signs of manipulation.",
+  "requestFramePermissions": []
+}
